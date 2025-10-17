@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wisa Ahmadzai — Web Developer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Wisa Ahmadzai</h1>
+        <p class="tagline">Web Developer — Frontend & Interactive UI</p>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container reveal">
+      <div class="hero-left">
+        <h2 class="headline"><span id="typing"></span></h2>
+        <p class="lead">A 14-year-old web developer building clean, usable interfaces and small web apps. I focus on HTML, CSS, JavaScript and clean code. I enjoy creating interactive learning tools like quizzes.</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="#projects">See my work</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+
+        <ul class="meta">
+          <li><strong>Languages:</strong> Dari · Persian · Pashto · English · Hindi</li>
+          <li><strong>Tools:</strong> Git · VS Code · Chrome DevTools</li>
+        </ul>
+      </div>
+
+      <div class="hero-right float">
+        <div class="photo-frame">
+          <img src="photo-placeholder.png" alt="Wisa Ahmadzai — profile photo" id="profile-photo">
+        </div>
+        <p class="photo-caption">Wisa Ahmadzai — Web Developer</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container reveal">
+      <h3 class="section-title">About</h3>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm Wisa Ahmadzai, a 14-year-old web developer with a strong passion for crafting simple, elegant user experiences. I build interactive web projects and learning tools using HTML, CSS and JavaScript. I enjoy solving problems by breaking them down into clean code and reliable UI. I also speak multiple languages — Dari, Persian, Pashto, English and Hindi — which helps me create inclusive projects for different audiences.</p>
+          <p>One of my proud projects is a <strong>General Knowledge Quiz</strong> app, built with JSON-driven questions and responsive design, showing how simplicity and logic can work together. I'm currently improving my JavaScript and Git workflow to move toward bigger, smarter projects.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card"><span class="num">14</span><span class="label">Years old</span></div>
+          <div class="stat-card"><span class="num">5</span><span class="label">Skills listed</span></div>
+          <div class="stat-card"><span class="num">1</span><span class="label">Public project</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container reveal">
+      <h3 class="section-title">Skills</h3>
+      <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">JSON</div>
+        <div class="skill">Git</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container reveal">
+      <h3 class="section-title">Projects</h3>
+      <div class="projects-list">
+        <article class="project">
+          <div class="project-info">
+            <h4 class="project-title">General Knowledge Quiz</h4>
+            <p class="project-desc">A responsive quiz app built with HTML, CSS, and JavaScript. The questions are JSON-based and the design adapts beautifully to all screens.</p>
+            <div class="project-links">
+              <a class="link" href="https://ahmadzaiwisa-eng.github.io/general-knowledge-quiz/" target="_blank">Live demo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container reveal">
+      <h3 class="section-title">Contact</h3>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h4>Get in touch</h4>
+          <p>If you'd like to talk about a project or collaboration, send a message below or email me directly.</p>
+          <div class="socials">
+            <a href="https://github.com/ahmadzaiwisa-eng" target="_blank">GitHub</a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <label><span>Name</span><input name="name" type="text" placeholder="Your name" required></label>
+          <label><span>Email</span><input name="email" type="email" placeholder="you@example.com" required></label>
+          <label><span>Message</span><textarea name="message" rows="5" placeholder="Write your message..." required></textarea></label>
+          <button type="submit" class="btn">Send message</button>
+          <p class="form-note">Note: The form opens your email app. Replace placeholder email in <code>script.js</code> with your real one.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Wisa Ahmadzai — Built with care ✦</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
